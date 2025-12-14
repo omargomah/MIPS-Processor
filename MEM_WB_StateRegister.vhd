@@ -6,8 +6,8 @@ use IEEE.STD_LOGIC_UNSIGNED.ALL;
 entity MEM_WB_StateRegister is
     Port ( 
 	CLK: in  STD_LOGIC;
-	LOAD : in  STD_LOGIC_VECTOR (69 downto 0):= (others => '0');
-    OUTPUT : out  STD_LOGIC_VECTOR (69 downto 0):= (others => '0')
+	LOAD : in  STD_LOGIC_VECTOR (70 downto 0):= (others => '0');
+    OUTPUT : out  STD_LOGIC_VECTOR (70 downto 0):= (others => '0')
     );
 end MEM_WB_StateRegister ;
 architecture Behavioural of MEM_WB_StateRegister is
