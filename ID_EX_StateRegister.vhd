@@ -6,8 +6,8 @@ use IEEE.STD_LOGIC_UNSIGNED.ALL;
 entity ID_EX_StateRegister is
     Port ( 
 	CLK: in  STD_LOGIC;
-	LOAD : in  STD_LOGIC_VECTOR (113 downto 0):= (others => '0');
-    OUTPUT : out  STD_LOGIC_VECTOR (113 downto 0):= (others => '0')
+	LOAD : in  STD_LOGIC_VECTOR (120 downto 0):= (others => '0');
+    OUTPUT : out  STD_LOGIC_VECTOR (120 downto 0):= (others => '0')
     );
 end ID_EX_StateRegister ;
 architecture Behavioural of ID_EX_StateRegister is
