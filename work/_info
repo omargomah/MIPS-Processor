@@ -13,1113 +13,1165 @@ T_opt
 VkWEVgQ4IKWj8c<^aAdPfL0
 04 5 10 work adder behavioral 1
 =1-20c19b393587-6914d2ad-29f-3ab0
-o-quiet -auto_acc_if_foreign -work work
-tCvgOpt 0
+Z1 o-quiet -auto_acc_if_foreign -work work
+Z2 tCvgOpt 0
 n@_opt
-OL;O;10.7;67
+Z3 OL;O;10.7;67
 R0
+T_opt1
+!s110 1765834464
+V<YC3bTT6eYB^@<PgPGFjg0
+04 22 8 work mips_processor_pipline behavier 1
+=1-20c19b393587-69407ee0-1e2-1428
+R1
+R2
+n@_opt1
+R3
 Eadder
-Z1 w1763163988
-Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
-Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
-Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
-Z5 dD:/Level_3/data_1/Orgnization/MIPS-Processor
-Z6 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Adder.vhd
-Z7 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Adder.vhd
+Z4 w1763163988
+Z5 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z6 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z7 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+Z8 dD:/Level_3/data_1/Orgnization/MIPS-Processor
+Z9 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Adder.vhd
+Z10 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Adder.vhd
 l0
 L4
 VA8I1BTbCmScC@6aDB3KFZ0
 !s100 zUCO@DAZ<hQ0[@@j?Tf`90
-Z8 OL;C;10.7;67
+Z11 OL;C;10.7;67
 32
-Z9 !s110 1765647464
+Z12 !s110 1765828660
 !i10b 1
-Z10 !s108 1765647464.000000
-Z11 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Adder.vhd|
-Z12 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Adder.vhd|
+Z13 !s108 1765828660.000000
+Z14 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Adder.vhd|
+Z15 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Adder.vhd|
 !i113 0
-Z13 o-work work -2002 -explicit
-Z14 tExplicit 1 CvgOpt 0
+Z16 o-work work -2002 -explicit
+Z17 tExplicit 1 CvgOpt 0
 Abehavioral
-R2
-R3
-R4
+R5
+R6
+R7
 DEx4 work 5 adder 0 22 A8I1BTbCmScC@6aDB3KFZ0
 l11
 L10
 VQ`al^l=EgnWoz7iXEPWE73
 !s100 cClIM8GD6cbD5Sm9Z][CZ3
-R8
-32
-R9
-!i10b 1
-R10
 R11
+32
 R12
-!i113 0
+!i10b 1
 R13
 R14
+R15
+!i113 0
+R16
+R17
 Ealu
-Z15 w1763741461
-Z16 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
-Z17 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
-R3
-R4
-R5
-Z18 8D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_old.vhd
-Z19 FD:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_old.vhd
+Z18 w1763741461
+Z19 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+Z20 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+R6
+R7
+R8
+Z21 8D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_old.vhd
+Z22 FD:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_old.vhd
 l0
 L6
 V3e86[VeDj`FX]7jc^NO6f0
 !s100 Glb]^=^l1=B1T@nJ9WBc@1
-R8
+R11
 32
-Z20 !s110 1765647465
+R12
 !i10b 1
-R10
-Z21 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_old.vhd|
-Z22 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_old.vhd|
-!i113 0
 R13
-R14
-Abehavioral
+Z23 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_old.vhd|
+Z24 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_old.vhd|
+!i113 0
 R16
 R17
-R3
-R4
+Abehavioral
+R19
+R20
+R6
+R7
 DEx4 work 3 alu 0 22 3e86[VeDj`FX]7jc^NO6f0
 l18
 L17
 VSK4hE9M`?OgiIKO8zjULb2
 !s100 ]4zS1Th?3CM8m?l5Zh9Xo2
-R8
+R11
 32
-R20
+R12
 !i10b 1
-R10
-R21
-R22
-!i113 0
 R13
-R14
-Ealu_control_unit
-Z23 w1763164055
+R23
+R24
+!i113 0
 R16
 R17
-R3
-R4
-R5
-Z24 8D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_Control.vhd
-Z25 FD:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_Control.vhd
+Ealu_control_unit
+Z25 w1763164055
+R19
+R20
+R6
+R7
+R8
+Z26 8D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_Control.vhd
+Z27 FD:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_Control.vhd
 l0
 L8
 VAdio3fVYAfKZ<3G@Q^Lhh1
 !s100 Mz84Fn39<2oM:Y6TW6PGE1
-R8
+R11
 32
-R9
+R12
 !i10b 1
-R10
-Z26 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_Control.vhd|
-Z27 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_Control.vhd|
-!i113 0
 R13
-R14
-Abehavioral
+Z28 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_Control.vhd|
+Z29 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/ALU_Control.vhd|
+!i113 0
 R16
 R17
-R3
-R4
+Abehavioral
+R19
+R20
+R6
+R7
 DEx4 work 16 alu_control_unit 0 22 Adio3fVYAfKZ<3G@Q^Lhh1
 l19
 L18
 VAVPD;TN=6nkA4KQ1=BjBB0
 !s100 53^Q4cC4^F<`LQR?LY3bL0
-R8
+R11
 32
-R9
+R12
 !i10b 1
-R10
-R26
-R27
-!i113 0
 R13
-R14
-Econtrol_unit
-Z28 w1763164001
+R28
+R29
+!i113 0
 R16
 R17
-R3
-R4
-R5
-Z29 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Control_Unit.vhd
-Z30 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Control_Unit.vhd
+Econtrol_unit
+Z30 w1763164001
+R19
+R20
+R6
+R7
+R8
+Z31 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Control_Unit.vhd
+Z32 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Control_Unit.vhd
 l0
 L7
 VLKh:<hZ4?nTC_n580^kDe2
 !s100 TmkKUM8E<[GZa40Q[KS_a3
-R8
+R11
 32
-R20
+R12
 !i10b 1
-Z31 !s108 1765647465.000000
-Z32 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Control_Unit.vhd|
-Z33 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Control_Unit.vhd|
-!i113 0
 R13
-R14
-Abehavioral
+Z33 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Control_Unit.vhd|
+Z34 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Control_Unit.vhd|
+!i113 0
 R16
 R17
-R3
-R4
+Abehavioral
+R19
+R20
+R6
+R7
 DEx4 work 12 control_unit 0 22 LKh:<hZ4?nTC_n580^kDe2
 l25
 L24
 V3mG^;0Qi@O4?PQNz`0h<A1
 !s100 U?YdTz?@261dXaHWNX;be3
-R8
+R11
 32
-R20
+R12
 !i10b 1
-R31
-R32
-R33
-!i113 0
 R13
-R14
+R33
+R34
+!i113 0
+R16
+R17
 Edata_mem
-R15
-R2
-R3
-R4
+R18
 R5
-Z34 8D:/Level_3/data_1/Orgnization/MIPS-Processor/d_mem_new.vhd
-Z35 FD:/Level_3/data_1/Orgnization/MIPS-Processor/d_mem_new.vhd
+R6
+R7
+R8
+Z35 8D:/Level_3/data_1/Orgnization/MIPS-Processor/d_mem_new.vhd
+Z36 FD:/Level_3/data_1/Orgnization/MIPS-Processor/d_mem_new.vhd
 l0
 L4
 V6:jocl;3_K9DdGdmn<VW<3
 !s100 eb21dmZOn^H39^KY3QO>`2
-R8
+R11
 32
-R20
+R12
 !i10b 1
-R31
-Z36 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/d_mem_new.vhd|
-Z37 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/d_mem_new.vhd|
-!i113 0
 R13
-R14
+Z37 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/d_mem_new.vhd|
+Z38 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/d_mem_new.vhd|
+!i113 0
+R16
+R17
 Artl
-R2
-R3
-R4
+R5
+R6
+R7
 DEx4 work 8 data_mem 0 22 6:jocl;3_K9DdGdmn<VW<3
 l21
 L16
 VfUTNdO=U:4BL35@SoAeZm1
 !s100 TdTDQRabMn^kFNXlDz9Fb1
-R8
+R11
 32
-R20
+R12
 !i10b 1
-R31
-R36
-R37
-!i113 0
 R13
-R14
+R37
+R38
+!i113 0
+R16
+R17
 Eequality_comparator
-R15
-R3
-R4
-R5
-Z38 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Compartor.vhd
-Z39 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Compartor.vhd
+R18
+R6
+R7
+R8
+Z39 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Compartor.vhd
+Z40 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Compartor.vhd
 l0
 L4
 V_5EAKI_W_VN9E`2=BEI[;2
 !s100 1o@M1]B<Na02c;0JdcNGP1
-R8
+R11
 32
-Z40 !s110 1765647467
+Z41 !s110 1765828662
 !i10b 1
-Z41 !s108 1765647467.000000
-Z42 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Compartor.vhd|
-Z43 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Compartor.vhd|
+Z42 !s108 1765828662.000000
+Z43 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Compartor.vhd|
+Z44 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Compartor.vhd|
 !i113 0
-R13
-R14
+R16
+R17
 Abehavioral
-R3
-R4
+R6
+R7
 DEx4 work 19 equality_comparator 0 22 _5EAKI_W_VN9E`2=BEI[;2
 l13
 L12
 VZ2G?DR51`ONilmG4X4z8T3
 !s100 S8Gj3^XHQL;XU56<2`?G52
-R8
+R11
 32
-R40
-!i10b 1
 R41
+!i10b 1
 R42
 R43
+R44
 !i113 0
-R13
-R14
-Eex_mem_stateregister
-Z44 w1765667538
 R16
 R17
-R3
-R4
-R5
-Z45 8D:/Level_3/data_1/Orgnization/MIPS-Processor/EX_MEM_StateRegister.vhd
-Z46 FD:/Level_3/data_1/Orgnization/MIPS-Processor/EX_MEM_StateRegister.vhd
+Eex_mem_stateregister
+Z45 w1765672249
+R19
+R20
+R6
+R7
+R8
+Z46 8D:/Level_3/data_1/Orgnization/MIPS-Processor/EX_MEM_StateRegister.vhd
+Z47 FD:/Level_3/data_1/Orgnization/MIPS-Processor/EX_MEM_StateRegister.vhd
 l0
 L6
 V;<hM`gAdE=46<eA7f6H3K2
 !s100 WhRX?fo0:I>BKMf9kW2Q`0
-R8
+R11
 32
-Z47 !s110 1765667540
+R41
 !i10b 1
-Z48 !s108 1765667540.000000
-Z49 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/EX_MEM_StateRegister.vhd|
-Z50 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/EX_MEM_StateRegister.vhd|
+R42
+Z48 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/EX_MEM_StateRegister.vhd|
+Z49 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/EX_MEM_StateRegister.vhd|
 !i113 0
-R13
-R14
-Abehavioural
 R16
 R17
-R3
-R4
+Abehavioural
+R19
+R20
+R6
+R7
 DEx4 work 20 ex_mem_stateregister 0 22 ;<hM`gAdE=46<eA7f6H3K2
 l14
 L13
 V?[23GRT1kC=PL92fW_jF41
 !s100 1KKS8F<7=`]WhVdJG58FZ0
-R8
+R11
 32
-R47
+R41
 !i10b 1
+R42
 R48
 R49
-R50
 !i113 0
-R13
-R14
-Eforwarding_unit
-Z51 w1765647212
 R16
 R17
-R3
-R4
-R5
-Z52 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Forwarding_Unit.vhd
-Z53 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Forwarding_Unit.vhd
+Eforwarding_unit
+Z50 w1765832400
+R19
+R20
+R6
+R7
+R8
+Z51 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Forwarding_Unit.vhd
+Z52 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Forwarding_Unit.vhd
 l0
 L6
-V>2N0a^TFP0034801iLG;l0
-!s100 hN1>@C8XV1U?JjS:VA]ek3
-R8
+VjQIghYQTfA3bgoIXHDNh12
+!s100 :Z>3U[bYZcbFe`Z2:K9c01
+R11
 32
-R40
+Z53 !s110 1765832410
 !i10b 1
-R41
-Z54 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Forwarding_Unit.vhd|
-Z55 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Forwarding_Unit.vhd|
+Z54 !s108 1765832410.000000
+Z55 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Forwarding_Unit.vhd|
+Z56 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Forwarding_Unit.vhd|
 !i113 0
-R13
-R14
-Abehavioral
 R16
 R17
-R3
-R4
-DEx4 work 15 forwarding_unit 0 22 >2N0a^TFP0034801iLG;l0
-l29
+Abehavioral
+R19
+R20
+R6
+R7
+DEx4 work 15 forwarding_unit 0 22 jQIghYQTfA3bgoIXHDNh12
+l30
 L27
-VRDY10cW]l3R449BI^<DgG2
-!s100 jO52hYZ2LYg2QF:F1foKN3
-R8
+VaX<82h1iG[zh[D?bm;c5l2
+!s100 7EAVW^U[9Df9gf7_HG2;`3
+R11
 32
-R40
+R53
 !i10b 1
-R41
 R54
 R55
+R56
 !i113 0
-R13
-R14
-Ehazard_detection
-R51
 R16
 R17
-R3
-R4
-R5
-Z56 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Hazard_detection.vhd
-Z57 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Hazard_detection.vhd
+Ehazard_detection
+Z57 w1765647212
+R19
+R20
+R6
+R7
+R8
+Z58 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Hazard_detection.vhd
+Z59 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Hazard_detection.vhd
 l0
 L7
 VRcdi]8QIJoGLl=QSJoF[a3
 !s100 E<NG<ADa1M5;9`X0V0I0_0
-R8
+R11
 32
-R40
-!i10b 1
 R41
-Z58 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Hazard_detection.vhd|
-Z59 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Hazard_detection.vhd|
+!i10b 1
+R42
+Z60 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Hazard_detection.vhd|
+Z61 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Hazard_detection.vhd|
 !i113 0
-R13
-R14
-Abehavioral
 R16
 R17
-R3
-R4
+Abehavioral
+R19
+R20
+R6
+R7
 DEx4 work 16 hazard_detection 0 22 Rcdi]8QIJoGLl=QSJoF[a3
 l29
 L24
 V6Bblb^SBomX43dZYHffEA2
 !s100 ^H[3OA?EIB`g6H5oNQSf21
-R8
+R11
 32
-R40
-!i10b 1
 R41
-R58
-R59
+!i10b 1
+R42
+R60
+R61
 !i113 0
-R13
-R14
-Eid_ex_stateregister
-Z60 w1765660352
 R16
 R17
-R3
-R4
-R5
-Z61 8D:/Level_3/data_1/Orgnization/MIPS-Processor/ID_EX_StateRegister.vhd
-Z62 FD:/Level_3/data_1/Orgnization/MIPS-Processor/ID_EX_StateRegister.vhd
+Eid_ex_stateregister
+R45
+R19
+R20
+R6
+R7
+R8
+Z62 8D:/Level_3/data_1/Orgnization/MIPS-Processor/ID_EX_StateRegister.vhd
+Z63 FD:/Level_3/data_1/Orgnization/MIPS-Processor/ID_EX_StateRegister.vhd
 l0
 L6
 VKUYR46LEKY@3Sz=cn=j:D0
 !s100 IjKIKHGzaIA?g0iIbf:n_3
-R8
+R11
 32
-Z63 !s110 1765660356
+R41
 !i10b 1
-Z64 !s108 1765660355.000000
-Z65 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/ID_EX_StateRegister.vhd|
-Z66 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/ID_EX_StateRegister.vhd|
+R42
+Z64 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/ID_EX_StateRegister.vhd|
+Z65 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/ID_EX_StateRegister.vhd|
 !i113 0
-R13
-R14
-Abehavioural
 R16
 R17
-R3
-R4
+Abehavioural
+R19
+R20
+R6
+R7
 DEx4 work 19 id_ex_stateregister 0 22 KUYR46LEKY@3Sz=cn=j:D0
 l14
 L13
 V7AM7NLXK``G0G^5dK>9Q22
 !s100 :D?OZD_zdFT?o>W4ge2;73
-R8
+R11
 32
-R63
+R41
 !i10b 1
+R42
 R64
 R65
-R66
 !i113 0
-R13
-R14
-Eif_ex_stateregister
-Z67 w1763739705
 R16
 R17
-R3
-R4
-R5
-R61
+Eif_ex_stateregister
+Z66 w1763739705
+R19
+R20
+R6
+R7
+R8
 R62
+R63
 l0
 L6
 VI_OZ9G5^cVCYX@ejYb2]D2
 !s100 X8mB`]W7EV7Ng3PKzlDU>1
-R8
+R11
 32
-Z68 !s110 1763739706
+Z67 !s110 1763739706
 !i10b 1
-Z69 !s108 1763739706.000000
+Z68 !s108 1763739706.000000
+R64
 R65
-R66
 !i113 0
-R13
-R14
-Abehavioural
 R16
 R17
-R3
-R4
+Abehavioural
+R19
+R20
+R6
+R7
 DEx4 work 19 if_ex_stateregister 0 22 I_OZ9G5^cVCYX@ejYb2]D2
 l14
 L13
 VZHi[llK5_7>Wc7geBW4@]3
 !s100 H>>lfBb^OMm87B;ooL3iA0
-R8
+R11
 32
-R68
+R67
 !i10b 1
-R69
+R68
+R64
 R65
-R66
 !i113 0
-R13
-R14
-Eif_id_stateregister
-Z70 w1765655297
 R16
 R17
-R3
-R4
-R5
-Z71 8D:/Level_3/data_1/Orgnization/MIPS-Processor/IF_ID_StateRegister.vhd
-Z72 FD:/Level_3/data_1/Orgnization/MIPS-Processor/IF_ID_StateRegister.vhd
+Eif_id_stateregister
+R45
+R19
+R20
+R6
+R7
+R8
+Z69 8D:/Level_3/data_1/Orgnization/MIPS-Processor/IF_ID_StateRegister.vhd
+Z70 FD:/Level_3/data_1/Orgnization/MIPS-Processor/IF_ID_StateRegister.vhd
 l0
 L6
 VWiT9X_^i58G7cjL7S[<EO3
 !s100 h=@;ag[ZcCJ3>^m2ZA3Bi2
-R8
+R11
 32
-Z73 !s110 1765655299
+R41
 !i10b 1
-Z74 !s108 1765655299.000000
-Z75 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/IF_ID_StateRegister.vhd|
-Z76 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/IF_ID_StateRegister.vhd|
+Z71 !s108 1765828661.000000
+Z72 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/IF_ID_StateRegister.vhd|
+Z73 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/IF_ID_StateRegister.vhd|
 !i113 0
-R13
-R14
-Abehavioural
 R16
 R17
-R3
-R4
+Abehavioural
+R19
+R20
+R6
+R7
 DEx4 work 19 if_id_stateregister 0 22 WiT9X_^i58G7cjL7S[<EO3
 l16
 L15
 VbAzSKgCDimdK4RdH?jb`z0
 !s100 e7G5KUfd44KI6:b6CUfFj2
-R8
+R11
 32
-R73
+R41
 !i10b 1
-R74
-R75
-R76
+R71
+R72
+R73
 !i113 0
-R13
-R14
+R16
+R17
 Einstruction_momery
-Z77 w1763126323
-R2
-R3
-R4
+Z74 w1763126323
 R5
-Z78 8D:/Level_3/data_1/Orgnization/MIPS-Processor/instruction_memory_new.vhd
-Z79 FD:/Level_3/data_1/Orgnization/MIPS-Processor/instruction_memory_new.vhd
+R6
+R7
+R8
+Z75 8D:/Level_3/data_1/Orgnization/MIPS-Processor/instruction_memory_new.vhd
+Z76 FD:/Level_3/data_1/Orgnization/MIPS-Processor/instruction_memory_new.vhd
 l0
 L5
 VBPXm84W36M7dC=cJKO8J:2
 !s100 amM6?enoAi6:V`8kR4z9S3
-R8
+R11
 32
-Z80 !s110 1763126480
+Z77 !s110 1763126480
 !i10b 1
-Z81 !s108 1763126479.000000
-Z82 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/instruction_memory_new.vhd|
-Z83 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/instruction_memory_new.vhd|
+Z78 !s108 1763126479.000000
+Z79 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/instruction_memory_new.vhd|
+Z80 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/instruction_memory_new.vhd|
 !i113 0
-R13
-R14
+R16
+R17
 Abehavioral
-R2
-R3
-R4
+R5
+R6
+R7
 DEx4 work 18 instruction_momery 0 22 BPXm84W36M7dC=cJKO8J:2
 l117
 L13
 Vb3n0FYe<GnEOfgC2WQOFj3
 !s100 d;l>Pn3H^44Z>AR@Chb__0
-R8
+R11
 32
-R80
+R77
 !i10b 1
-R81
-R82
-R83
-!i113 0
-R13
-R14
-Einstruction_momery_new
-R15
-R2
-R3
-R4
-R5
 R78
 R79
+R80
+!i113 0
+R16
+R17
+Einstruction_momery_new
+Z81 w1765834437
+R5
+R6
+R7
+R8
+R75
+R76
 l0
 L5
 V8NC@h6VYno[hDceQTn[2f0
 !s100 @Ij7E0Fg5<^b6]80Kd6Ak1
-R8
+R11
 32
-R20
+Z82 !s110 1765834442
 !i10b 1
-R31
-R82
-R83
+Z83 !s108 1765834442.000000
+R79
+R80
 !i113 0
-R13
-R14
+R16
+R17
 Abehavioral
-R2
-R3
-R4
+R5
+R6
+R7
 DEx4 work 22 instruction_momery_new 0 22 8NC@h6VYno[hDceQTn[2f0
 l116
 L12
-V^jNICE;SMiPhFM:jJQJZo2
-!s100 XoUY<OR::9kal8c`>b`5I0
-R8
+VX_UD[>HJkihc:5IR[d2I^3
+!s100 PkkJQHm;U8o7nc=4adMee3
+R11
 32
-R20
-!i10b 1
-R31
 R82
+!i10b 1
 R83
+R79
+R80
 !i113 0
-R13
-R14
-Ejump_shift
-Z84 w1763164013
 R16
 R17
-R3
-R4
-R5
+Ejump_shift
+Z84 w1763164013
+R19
+R20
+R6
+R7
+R8
 Z85 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Jump_Shift.vhd
 Z86 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Jump_Shift.vhd
 l0
 L8
 VTi;]Cn3ziCRilH9U2h`m61
 !s100 A:[zj^7O5i0Z]EEiX[`T13
-R8
+R11
 32
-R20
+Z87 !s110 1765828661
 !i10b 1
-R31
-Z87 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Jump_Shift.vhd|
-Z88 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Jump_Shift.vhd|
+R71
+Z88 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Jump_Shift.vhd|
+Z89 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Jump_Shift.vhd|
 !i113 0
-R13
-R14
-Abehavioral
 R16
 R17
-R3
-R4
+Abehavioral
+R19
+R20
+R6
+R7
 DEx4 work 10 jump_shift 0 22 Ti;]Cn3ziCRilH9U2h`m61
 l15
 L13
 Vk`Xm=SQ`hi3<dS2Hi8W7C3
 !s100 >ehYG>db5PYXaYYh8=2Jn0
-R8
+R11
 32
-R20
-!i10b 1
-R31
 R87
+!i10b 1
+R71
 R88
+R89
 !i113 0
-R13
-R14
-Emem_wb_stateregister
-Z89 w1765668095
 R16
 R17
-R3
-R4
-R5
+Emem_wb_stateregister
+R45
+R19
+R20
+R6
+R7
+R8
 Z90 8D:/Level_3/data_1/Orgnization/MIPS-Processor/MEM_WB_StateRegister.vhd
 Z91 FD:/Level_3/data_1/Orgnization/MIPS-Processor/MEM_WB_StateRegister.vhd
 l0
 L6
 V]cR=`8Hc@GDQ:iTRi`feT1
 !s100 3^:KBhJDNoc>bCg2hlX8d3
-R8
+R11
 32
-Z92 !s110 1765668097
+R41
 !i10b 1
-Z93 !s108 1765668097.000000
-Z94 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/MEM_WB_StateRegister.vhd|
-Z95 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/MEM_WB_StateRegister.vhd|
+R42
+Z92 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/MEM_WB_StateRegister.vhd|
+Z93 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/MEM_WB_StateRegister.vhd|
 !i113 0
-R13
-R14
-Abehavioural
 R16
 R17
-R3
-R4
+Abehavioural
+R19
+R20
+R6
+R7
 DEx4 work 20 mem_wb_stateregister 0 22 ]cR=`8Hc@GDQ:iTRi`feT1
 l14
 L13
 VhW21L5LjgnNWij1eGOZ401
 !s100 L4=bQE^G3ba[Y2gAO0^F=3
-R8
+R11
 32
-R92
+R41
 !i10b 1
+R42
+R92
 R93
-R94
-R95
 !i113 0
-R13
-R14
-Emips_single_cycle
-Z96 w1765672027
 R16
 R17
-R3
-R4
-R5
-Z97 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_processor_Pibline.vhd
-Z98 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_processor_Pibline.vhd
+Emips_processor_pipline
+Z94 w1765823508
+R19
+R20
+R6
+R7
+R8
+Z95 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_processor_Pibline.vhd
+Z96 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_processor_Pibline.vhd
+l0
+L5
+VEM^HBQcezicdgB1WS6a?R3
+!s100 nfEH;n6U[znocNUzUAi5f3
+R11
+32
+Z97 !s110 1765828663
+!i10b 1
+Z98 !s108 1765828663.000000
+Z99 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_processor_Pibline.vhd|
+Z100 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_processor_Pibline.vhd|
+!i113 0
+R16
+R17
+Abehavier
+R19
+R20
+R6
+R7
+DEx4 work 22 mips_processor_pipline 0 22 EM^HBQcezicdgB1WS6a?R3
+l206
+L10
+VLH0Fz@4b4U8JkjGfFgj;e1
+!s100 >=<U:nYVe4eg<AIP0=bGl1
+R11
+32
+R97
+!i10b 1
+R98
+R99
+R100
+!i113 0
+R16
+R17
+Emips_single_cycle
+R18
+R19
+R20
+R6
+R7
+R8
+Z101 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_single_cycle.vhd
+Z102 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_single_cycle.vhd
 l0
 L5
 VdS217O4iQ>`WPD98;4zai3
 !s100 Pa4_eKnh59L7Z6T?Td[:l0
-R8
+R11
 32
-Z99 !s110 1765672033
+R87
 !i10b 1
-Z100 !s108 1765672033.000000
-Z101 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_processor_Pibline.vhd|
-Z102 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_processor_Pibline.vhd|
+R71
+Z103 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_single_cycle.vhd|
+Z104 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mips_single_cycle.vhd|
 !i113 0
-R13
-R14
-Abehavier
 R16
 R17
-R3
-R4
-Z103 DEx4 work 17 mips_single_cycle 0 22 dS217O4iQ>`WPD98;4zai3
-l206
+Abehavier
+R19
+R20
+R6
+R7
+DEx4 work 17 mips_single_cycle 0 22 dS217O4iQ>`WPD98;4zai3
+l120
 L10
-VaoOfh=32LkJ`_7DQO7[1Q3
-!s100 Dcj1F<=Z1N_DOm2V]jGfM0
-R8
+VmH7V@[BiE4AN0[58NY3;a2
+!s100 ^h;^4ci5El=b>n5>[bzB>3
+R11
 32
-R99
+R87
 !i10b 1
-R100
-R101
-R102
+R71
+R103
+R104
 !i113 0
-R13
-R14
+R16
+R17
 Emux
-Z104 w1763163941
-R3
-R4
-R5
-Z105 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux.vhd
-Z106 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mux.vhd
+Z105 w1763163941
+R6
+R7
+R8
+Z106 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux.vhd
+Z107 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mux.vhd
 l0
 L4
 VTLg^Rm6fQRdQ_Vi4MII6[1
 !s100 j?nbTYe8ZBHbeSC<[1>G]0
-R8
+R11
 32
-R20
+R87
 !i10b 1
-R31
-Z107 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux.vhd|
-Z108 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux.vhd|
+R71
+Z108 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux.vhd|
+Z109 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux.vhd|
 !i113 0
-R13
-R14
+R16
+R17
 Abehavier
-R3
-R4
+R6
+R7
 DEx4 work 3 mux 0 22 TLg^Rm6fQRdQ_Vi4MII6[1
 l12
 L11
 VLU^G1NlIA=bYdez4jhOc81
 !s100 ;meT7LZ0U6`W9I89TkK^F1
-R8
+R11
 32
-R20
+R87
 !i10b 1
-R31
-R107
+R71
 R108
+R109
 !i113 0
-R13
-R14
+R16
+R17
 Emux2to1_32bit
 w1762972776
-R3
-R4
-R5
-R105
+R6
+R7
+R8
 R106
+R107
 l0
 L4
 VZR8Q_DCYbPS[GEAiJNmYd1
 !s100 9]dh<Fd[G[8LzQoYO:RFh0
-R8
+R11
 32
 !s110 1762972779
 !i10b 1
 !s108 1762972779.000000
-R107
 R108
+R109
 !i113 0
-R13
-R14
+R16
+R17
 Emux_2_1_3bits
-R15
-R3
-R4
-R5
-Z109 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_2_1_for_3bit.vhd
-Z110 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_2_1_for_3bit.vhd
+R18
+R6
+R7
+R8
+Z110 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_2_1_for_3bit.vhd
+Z111 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_2_1_for_3bit.vhd
 l0
 L4
 VDXERzlH88gAASjOcAeb^_1
 !s100 BRKJE>87Mz`_F>YKhiGS10
-R8
+R11
 32
-R40
-!i10b 1
 R41
-Z111 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_2_1_for_3bit.vhd|
-Z112 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_2_1_for_3bit.vhd|
+!i10b 1
+R42
+Z112 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_2_1_for_3bit.vhd|
+Z113 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_2_1_for_3bit.vhd|
 !i113 0
-R13
-R14
+R16
+R17
 Abehavier
-R3
-R4
+R6
+R7
 DEx4 work 13 mux_2_1_3bits 0 22 DXERzlH88gAASjOcAeb^_1
 l12
 L11
 V>^UY^PL6@>EeQGGa1J7N12
 !s100 Z_Me_BY7n<Bn67bGCna3R2
-R8
+R11
 32
-R40
-!i10b 1
 R41
-R111
+!i10b 1
+R42
 R112
+R113
 !i113 0
-R13
-R14
+R16
+R17
 Emux_4_1
-R15
-R3
-R4
-R5
-Z113 8D:/Level_3/data_1/Orgnization/MIPS-Processor/MuX_4_1.vhd
-Z114 FD:/Level_3/data_1/Orgnization/MIPS-Processor/MuX_4_1.vhd
+R18
+R6
+R7
+R8
+Z114 8D:/Level_3/data_1/Orgnization/MIPS-Processor/MuX_4_1.vhd
+Z115 FD:/Level_3/data_1/Orgnization/MIPS-Processor/MuX_4_1.vhd
 l0
 L3
 VWjhHV9SVb_0O_WM>>mY?30
 !s100 2^lHGKA>c_167::@IDK^D1
-R8
+R11
 32
-R40
-!i10b 1
 R41
-Z115 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/MuX_4_1.vhd|
-Z116 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/MuX_4_1.vhd|
+!i10b 1
+R42
+Z116 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/MuX_4_1.vhd|
+Z117 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/MuX_4_1.vhd|
 !i113 0
-R13
-R14
+R16
+R17
 Abehavier
-R3
-R4
+R6
+R7
 DEx4 work 7 mux_4_1 0 22 WjhHV9SVb_0O_WM>>mY?30
 l13
 L12
 V0o_g3HoLPQ?Skee@VPHja1
 !s100 =hQ?VWXXK4V?DGRe]S40G3
-R8
+R11
 32
-R40
-!i10b 1
 R41
-R115
+!i10b 1
+R42
 R116
+R117
 !i113 0
-R13
-R14
+R16
+R17
 Emux_5
-Z117 w1763163851
-R3
-R4
-R5
-Z118 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_5.vhd
-Z119 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_5.vhd
+Z118 w1763163851
+R6
+R7
+R8
+Z119 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_5.vhd
+Z120 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_5.vhd
 l0
 L3
 Vf:ailoIkJ^I5nLa>X8A2J3
 !s100 ??9gBi:3j^5[WW=iz55b]2
-R8
+R11
 32
-R20
+R87
 !i10b 1
-R31
-Z120 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_5.vhd|
-Z121 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_5.vhd|
+R71
+Z121 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_5.vhd|
+Z122 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_5.vhd|
 !i113 0
-R13
-R14
+R16
+R17
 Abehavier
-R3
-R4
+R6
+R7
 DEx4 work 5 mux_5 0 22 f:ailoIkJ^I5nLa>X8A2J3
 l11
 L10
 VSLM`O<Zh3aRXc;OZod4T<3
 !s100 DRU3WSZjbfVnSzbXbJhK`1
-R8
+R11
 32
-R20
+R87
 !i10b 1
-R31
-R120
+R71
 R121
+R122
 !i113 0
-R13
-R14
+R16
+R17
 Emux_stall_or_continue
-Z122 w1765657337
-R3
-R4
-R5
+R45
+R6
+R7
+R8
 Z123 8D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_Stall_or_continue.vhd
 Z124 FD:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_Stall_or_continue.vhd
 l0
 L3
 VT]Mn^BELKm;<8ed3[K?Gz3
 !s100 a8^KVOClmd0lMR50>CUdU3
-R8
+R11
 32
-Z125 !s110 1765657339
+R97
 !i10b 1
-Z126 !s108 1765657339.000000
-Z127 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_Stall_or_continue.vhd|
-Z128 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_Stall_or_continue.vhd|
+R98
+Z125 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_Stall_or_continue.vhd|
+Z126 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/Mux_Stall_or_continue.vhd|
 !i113 0
-R13
-R14
+R16
+R17
 Abehavier
-R3
-R4
+R6
+R7
 DEx4 work 21 mux_stall_or_continue 0 22 T]Mn^BELKm;<8ed3[K?Gz3
 l10
 L9
 VLZ<?T?`N`Rc?NNR<cX3m<1
 !s100 X`XhzQnfNMS0YMne@FoMi3
-R8
+R11
 32
-R125
+R97
 !i10b 1
+R98
+R125
 R126
-R127
-R128
 !i113 0
-R13
-R14
-Epc
-Z129 w1763163965
 R16
 R17
-R3
-R4
-R5
-Z130 8D:/Level_3/data_1/Orgnization/MIPS-Processor/PC.vhd
-Z131 FD:/Level_3/data_1/Orgnization/MIPS-Processor/PC.vhd
+Epc
+Z127 w1763163965
+R19
+R20
+R6
+R7
+R8
+Z128 8D:/Level_3/data_1/Orgnization/MIPS-Processor/PC.vhd
+Z129 FD:/Level_3/data_1/Orgnization/MIPS-Processor/PC.vhd
 l0
 L8
 V]mzAXOh8?2E[YW>?CVDb52
 !s100 ^SJN5CM4CkJo=`Ko>ggdb2
-R8
+R11
 32
-Z132 !s110 1765647466
+R87
 !i10b 1
-Z133 !s108 1765647466.000000
-Z134 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/PC.vhd|
-Z135 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/PC.vhd|
+R71
+Z130 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/PC.vhd|
+Z131 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/PC.vhd|
 !i113 0
-R13
-R14
-Abehavioural
 R16
 R17
-R3
-R4
+Abehavioural
+R19
+R20
+R6
+R7
 DEx4 work 2 pc 0 22 ]mzAXOh8?2E[YW>?CVDb52
 l18
 L15
 V0^PaLea484;hYK9IigIWT2
 !s100 z1SFlccAS2elfgXz2F^SD1
-R8
+R11
 32
-R132
+R87
 !i10b 1
-R133
-R134
-R135
+R71
+R130
+R131
 !i113 0
-R13
-R14
+R16
+R17
 Ereg_file
-R15
-R2
-R3
-R4
+R18
 R5
-Z136 8D:/Level_3/data_1/Orgnization/MIPS-Processor/reg_file_new.vhd
-Z137 FD:/Level_3/data_1/Orgnization/MIPS-Processor/reg_file_new.vhd
+R6
+R7
+R8
+Z132 8D:/Level_3/data_1/Orgnization/MIPS-Processor/reg_file_new.vhd
+Z133 FD:/Level_3/data_1/Orgnization/MIPS-Processor/reg_file_new.vhd
 l0
 L4
 VjAZE2H_ldbVbZFPRGJg:N3
 !s100 n_O2h@7f5gLNl7JLT0Di>3
-R8
+R11
 32
-R132
+R87
 !i10b 1
-R133
-Z138 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/reg_file_new.vhd|
-Z139 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/reg_file_new.vhd|
+R71
+Z134 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/reg_file_new.vhd|
+Z135 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/reg_file_new.vhd|
 !i113 0
-R13
-R14
+R16
+R17
 Artl
-R2
-R3
-R4
+R5
+R6
+R7
 DEx4 work 8 reg_file 0 22 jAZE2H_ldbVbZFPRGJg:N3
 l77
 L18
 V7;T0lzRU@VaAJOkLiW@;L1
 !s100 If@L`d<_0>^Pg7YC>nOVb3
-R8
+R11
 32
-R132
+R87
 !i10b 1
-R133
-R138
-R139
+R71
+R134
+R135
 !i113 0
-R13
-R14
-Eshift
-Z140 w1763163813
 R16
 R17
-R3
-R4
-R5
-Z141 8D:/Level_3/data_1/Orgnization/MIPS-Processor/SHIFT.vhd
-Z142 FD:/Level_3/data_1/Orgnization/MIPS-Processor/SHIFT.vhd
+Eshift
+Z136 w1763163813
+R19
+R20
+R6
+R7
+R8
+Z137 8D:/Level_3/data_1/Orgnization/MIPS-Processor/SHIFT.vhd
+Z138 FD:/Level_3/data_1/Orgnization/MIPS-Processor/SHIFT.vhd
 l0
 L8
 Vc3lmZA7<@Ld<M4dn3I<L93
 !s100 ]`T?RhgKl37c9QnHQ@NIE1
-R8
+R11
 32
-R132
+R87
 !i10b 1
-R133
-Z143 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/SHIFT.vhd|
-Z144 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/SHIFT.vhd|
+R71
+Z139 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/SHIFT.vhd|
+Z140 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/SHIFT.vhd|
 !i113 0
-R13
-R14
-Abehavioral
 R16
 R17
-R3
-R4
+Abehavioral
+R19
+R20
+R6
+R7
 DEx4 work 5 shift 0 22 c3lmZA7<@Ld<M4dn3I<L93
 l15
 L13
 VK2@ai0U3UfVMD9;c3jeXa3
 !s100 DBXaH@53PzoOJ:mPdeXF41
-R8
+R11
 32
-R132
+R87
 !i10b 1
-R133
-R143
-R144
+R71
+R139
+R140
 !i113 0
-R13
-R14
-Esign_extend
-Z145 w1763163975
 R16
 R17
-R3
-R4
-R5
-Z146 8D:/Level_3/data_1/Orgnization/MIPS-Processor/SIGN_EXTEND.vhd
-Z147 FD:/Level_3/data_1/Orgnization/MIPS-Processor/SIGN_EXTEND.vhd
+Esign_extend
+Z141 w1763163975
+R19
+R20
+R6
+R7
+R8
+Z142 8D:/Level_3/data_1/Orgnization/MIPS-Processor/SIGN_EXTEND.vhd
+Z143 FD:/Level_3/data_1/Orgnization/MIPS-Processor/SIGN_EXTEND.vhd
 l0
 L9
 V??`>J]5>^IR6o29@47Cgz1
 !s100 [hl_D_5;A18A;5:Z66l2<1
-R8
+R11
 32
-R132
+R87
 !i10b 1
-R133
-Z148 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/SIGN_EXTEND.vhd|
-Z149 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/SIGN_EXTEND.vhd|
+R71
+Z144 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|D:/Level_3/data_1/Orgnization/MIPS-Processor/SIGN_EXTEND.vhd|
+Z145 !s107 D:/Level_3/data_1/Orgnization/MIPS-Processor/SIGN_EXTEND.vhd|
 !i113 0
-R13
-R14
-Abehavioral
 R16
 R17
-R3
-R4
+Abehavioral
+R19
+R20
+R6
+R7
 DEx4 work 11 sign_extend 0 22 ??`>J]5>^IR6o29@47Cgz1
 l17
 L14
 VISjRdAMC]dk>YI79CL@BF1
 !s100 TXE?>@@4^3bV6LMHCd]P;2
-R8
+R11
 32
-R132
+R87
 !i10b 1
-R133
-R148
-R149
+R71
+R144
+R145
 !i113 0
-R13
-R14
+R16
+R17
