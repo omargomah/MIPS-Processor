@@ -2,12 +2,12 @@ library ieee;
 use ieee.std_logic_1164.all;
 use IEEE.STD_LOGIC_ARITH.ALL;
 use IEEE.STD_LOGIC_UNSIGNED.ALL;
-entity Mips_single_cycle is
+entity Mips_Processor_Pipline is
 port (
 	CLK: in std_logic
 );
-end  Mips_single_cycle;
-architecture behavier of Mips_single_cycle  is
+end  Mips_Processor_Pipline;
+architecture behavier of Mips_Processor_Pipline is
 Component SIGN_EXTEND is
     Port ( INPUT : in  STD_LOGIC_VECTOR (15 downto 0);
            OUTPUT : out  STD_LOGIC_VECTOR (31 downto 0));
@@ -192,7 +192,7 @@ Component MEM_WB_StateRegister is
 end Component;
 
 signal Jump_Address,pc_out,ReadData1,ReadData2,SignExtendOut,MuxAluSrcOut,AluResult,DataMemOut,MuxMemToRegOut,NextInsAdderOut,BranchShiftOut,BranchAdderOut,MuxBranchOut,MuxJumpOut: std_logic_vector(31 downto 0);
-signal ins_out,RT_Mux_FWD_out,RS_Mux_FWD_out,EX_MEM_Alu_output: std_logic_vector(31 downto 0);
+signal ins_out,ins_MEM_out,RT_Mux_FWD_out,RS_Mux_FWD_out,EX_MEM_Alu_output: std_logic_vector(31 downto 0);
 signal newClk,Branch_flag,ZeroFlag_ALu,Comparator_Output,Regdst,Jump ,Branch,Memread,Memtoreg,Memwrite,Alusrc,Regwrite,IF_ID_Write_stall,id_ex_mux_sel,memread_ID_EX,pcwrite ,WB_EX_MEM,WB_MEM_WB,Regwrite_Mem_WB:std_logic;
 signal Alu_op,Sel_MUX_RT,Sel_MUX_RS:std_logic_vector (1 downto 0) ;
 signal Mux_Regdst_out,rt_ID_EX ,RT_OR_RD_EX_MEM,RT_OR_RD_MEM_WB:std_logic_vector (4 downto 0) ;
@@ -211,7 +211,7 @@ newClk<=CLK and pcwrite;
 pc_x: PC port map(newClk ,MuxJumpOut,pc_out);
 
 	-- instruction-memory --
-inst_mem_x: instruction_momery_new port map(pc_out,ins_out);
+inst_mem_x: instruction_momery_new port map(pc_out,ins_MEM_out);
 
 	-- adder to get next instruction --
 next_ins_adder_x: Adder port map(pc_out,"00000000000000000000000000000100",NextInsAdderOut);
@@ -224,7 +224,7 @@ Mux_Branch_x: Mux port map(NextInsAdderOut,BranchAdderOut,Branch_flag,MuxBranchO
 Mux_Jump_x: Mux port map(MuxBranchOut,Jump_Address,Jump,MuxJumpOut);
 
 	-- stage-register --
-IF_ID_input<=NextInsAdderOut&ins_out;
+IF_ID_input<=NextInsAdderOut&ins_MEM_out;
 IF_ID_StateRegister_x: IF_ID_StateRegister port map(CLK,IF_ID_Write_stall,IF_ID_input,IF_ID_Output);
 
 -- 63-32 --> PC+4
