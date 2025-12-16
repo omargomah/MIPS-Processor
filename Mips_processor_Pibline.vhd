@@ -191,7 +191,7 @@ Component MEM_WB_StateRegister is
     );
 end Component;
 
-signal Jump_Address,pc_out,ReadData1,ReadData2,SignExtendOut,MuxAluSrcOut,AluResult,DataMemOut,MuxMemToRegOut,NextInsAdderOut,BranchShiftOut,BranchAdderOut,MuxBranchOut,MuxJumpOut: std_logic_vector(31 downto 0);
+signal Jump_Address,pc_out,pc_out_Fetch,ReadData1,ReadData2,SignExtendOut,MuxAluSrcOut,AluResult,DataMemOut,MuxMemToRegOut,NextInsAdderOut,BranchShiftOut,BranchAdderOut,MuxBranchOut,MuxJumpOut: std_logic_vector(31 downto 0);
 signal ins_out,ins_MEM_out,RT_Mux_FWD_out,RS_Mux_FWD_out,EX_MEM_Alu_output: std_logic_vector(31 downto 0);
 signal newClk,Branch_flag,ZeroFlag_ALu,Comparator_Output,Regdst,Jump ,Branch,Memread,Memtoreg,Memwrite,Alusrc,Regwrite,IF_ID_Write_stall,id_ex_mux_sel,memread_ID_EX,pcwrite ,WB_EX_MEM,WB_MEM_WB,Regwrite_Mem_WB:std_logic;
 signal Alu_op,Sel_MUX_RT,Sel_MUX_RS:std_logic_vector (1 downto 0) ;
@@ -208,13 +208,13 @@ begin
 FETCH_STAGE_BLOCK_LABEL: if TRUE generate
 -- Fetch-stagec
 newClk<=CLK and pcwrite;
-pc_x: PC port map(newClk ,MuxJumpOut,pc_out);
+pc_x: PC port map(newClk ,MuxJumpOut,pc_out_Fetch);
 
 	-- instruction-memory --
-inst_mem_x: instruction_momery_new port map(pc_out,ins_MEM_out);
+inst_mem_x: instruction_momery_new port map(pc_out_Fetch,ins_MEM_out);
 
 	-- adder to get next instruction --
-next_ins_adder_x: Adder port map(pc_out,"00000000000000000000000000000100",NextInsAdderOut);
+next_ins_adder_x: Adder port map(pc_out_Fetch,"00000000000000000000000000000100",NextInsAdderOut);
 
 	-- this the first mux that determine the Pc in sigle cycle --
 Branch_flag<=Branch and Comparator_Output;
