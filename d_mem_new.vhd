@@ -9,7 +9,7 @@ entity data_mem is
         
         addr     : in std_logic_vector(31 downto 0);                   
         data_in  : in std_logic_vector(31 downto 0);                   
-        data_out : out std_logic_vector(31 downto 0)
+        data_out : out std_logic_vector(31 downto 0):= (others =>'0')
     );
 end entity data_mem;
 
