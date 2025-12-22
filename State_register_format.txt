@@ -1,0 +1,41 @@
+
+state-register-Fetch
+-- 63-32 --> PC+4
+-- 31-0 --> instruction
+
+state-register-Decode
+--120 --> 111  control
+--	120 --> regdst
+--	119 --> jump
+--	118 --> branch
+--	117 --> memread
+--	116 --> memtoreg
+--	115 - 114 --> aluop
+--	113 --> memwrite
+--	112 --> alusrc
+--	111 --> regwrite 
+--110 --> 79 operand1
+--78 ---> 47 operand2
+--46 ---> 15 offset
+--14 ---> 10 rs
+--9 --> 5 rt
+--4 --> 0   rd
+
+
+
+state-register-Excute
+-- 72 --> regwrite
+-- 71 --> memtoreg
+-- 70 --> memread
+-- 69 --> memwrite
+-- 68-37 --> aluResult
+-- 36-5 --> writedata for SW
+-- 4-0 --> rt or rd value 
+
+
+state-register-MEM
+-- 70 --> regwrite
+-- 69 --> memtoreg
+-- 68-37 --> memoryOutput
+-- 36-5 --> aluresult
+-- 4-0 --> rt or rd value

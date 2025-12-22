@@ -195,7 +195,7 @@ signal Jump_Address,pc_out,pc_out_Fetch,ReadData1,ReadData2,SignExtendOut,MuxAlu
 signal ins_out,ins_MEM_out,RT_Mux_FWD_out,RS_Mux_FWD_out,EX_MEM_Alu_output: std_logic_vector(31 downto 0);
 signal newClk,Branch_flag,ZeroFlag_ALu,Comparator_Output,Regdst,Jump ,Branch,Memread,Memtoreg,Memwrite,Alusrc,Regwrite,IF_ID_Write_stall,id_ex_mux_sel,memread_ID_EX,pcwrite ,WB_EX_MEM,WB_MEM_WB,Regwrite_Mem_WB:std_logic;
 signal Alu_op,Sel_MUX_RT,Sel_MUX_RS:std_logic_vector (1 downto 0) ;
-signal Mux_Regdst_out,rt_ID_EX ,RT_OR_RD_EX_MEM,RT_OR_RD_MEM_WB:std_logic_vector (4 downto 0) ;
+signal Mux_Regdst_out,rt_ID_EX ,RT_OR_RD_EX_MEM,RT_OR_RD_MEM_WB,Mux_Regdst_out_WB:std_logic_vector (4 downto 0) ;
 signal AluControlOut :std_logic_vector (3 downto 0) ;
 signal JumpShiftLeftOut: std_logic_vector (27 downto 0);
 signal IF_ID_Output,IF_ID_input: std_logic_vector (63 downto 0);
@@ -206,14 +206,14 @@ signal MEM_WB_Output,MEM_WB_Input:std_logic_vector (70 downto 0);
 begin
 -- the concatnet of data in state register is from up to down from image
 FETCH_STAGE_BLOCK_LABEL: if TRUE generate
--- Fetch-stagec
+-- Fetch-stage
 newClk<=CLK and pcwrite;
 pc_x: PC port map(newClk ,MuxJumpOut,pc_out_Fetch);
 
 	-- instruction-memory --
 inst_mem_x: instruction_momery_new port map(pc_out_Fetch,ins_MEM_out);
 
-	-- adder to get next instruction --
+	-- adder to get next instruction address --
 next_ins_adder_x: Adder port map(pc_out_Fetch,"00000000000000000000000000000100",NextInsAdderOut);
 
 	-- this the first mux that determine the Pc in sigle cycle --
@@ -240,7 +240,7 @@ ins_out<=IF_ID_Output(31 downto 0);
 pc_out<=IF_ID_Output(63 downto 32);
 
 		-- register-file --
-reg_file_x: reg_file port map(CLK,Regwrite_Mem_WB,ins_out(25 downto 21),ins_out(20 downto 16),Mux_Regdst_out,MuxMemToRegOut,ReadData1,ReadData2);
+reg_file_x: reg_file port map(CLK,Regwrite_Mem_WB,ins_out(25 downto 21),ins_out(20 downto 16),Mux_Regdst_out_WB,MuxMemToRegOut,ReadData1,ReadData2);
 Equality_Comparator_x: Equality_Comparator  port map(ReadData1,ReadData2,Comparator_Output);
 
 
@@ -251,7 +251,7 @@ Mux_Stall_Or_Continue_x: Mux_Stall_Or_Continue port map(Mux_Stall_Or_Continue_In
 
 		-- this for inst Jump --
 Jump_Shift_Left_x:Jump_Shift port map(ins_out(25 downto 0), JumpShiftLeftOut);
-Jump_Address <= NextInsAdderOut(31 downto 28) &JumpShiftLeftOut;
+Jump_Address <= pc_out(31 downto 28) &JumpShiftLeftOut;
 
 
 		-- this for inst beq --
@@ -351,10 +351,12 @@ end generate MEM_STAGE_BLOCK_LABEL;
 WB_STAGE_BLOCK_LABEL: if TRUE generate
 -- WB-stage
 	-- assig old values for regfile the flag of regwrite
-WB_MEM_WB <= MEM_WB_Output(70);
+Regwrite_Mem_WB <= MEM_WB_Output(70);
+Mux_Regdst_out_WB <= MEM_WB_Output(4 downto 0); 
+
 	-- assig old values for fowarding unit
 RT_OR_RD_MEM_WB <=  MEM_WB_Output(4 downto 0);
-Regwrite_Mem_WB <= MEM_WB_Output(70);
+WB_MEM_WB <= MEM_WB_Output(70);
 
 	--mux to determine with value will write in regfile from alu or from MEM
 Mux_MemToReg_x: Mux port map(MEM_WB_Output(36 downto 5),MEM_WB_Output(68 downto 37) ,MEM_WB_Output(69),MuxMemToRegOut);
