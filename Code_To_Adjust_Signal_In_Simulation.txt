@@ -1,0 +1,125 @@
+# ==========================================
+# 0. OPEN WAVE WINDOW & RESET
+# ==========================================
+view wave
+delete wave *
+
+# Set the path to your entity
+set ENTITY_PATH /mips_processor_pipline/
+
+# ==========================================
+# 1. GLOBAL CONTROL & HAZARD
+# ==========================================
+add wave -noupdate -divider "GLOBAL CONTROL"
+add wave -noupdate -label "Clock (CLK)" -radix binary $ENTITY_PATH\CLK
+add wave -noupdate -color {RoyalBlue} -label "Clock Gated (newClk)" -radix binary $ENTITY_PATH\newClk
+
+add wave -noupdate -divider "HAZARD & STALL"
+add wave -noupdate -color red -label "PC Write En (pcwrite)" -radix binary $ENTITY_PATH\pcwrite
+add wave -noupdate -color red -label "IF/ID Write En (Stall)" -radix binary $ENTITY_PATH\IF_ID_Write_stall
+add wave -noupdate -color red -label "Bubble En (ID/EX Mux)" -radix binary $ENTITY_PATH\id_ex_mux_sel
+add wave -noupdate -group "Hazard Check Regs" -label "Rt ID/EX (LW check)" -radix unsigned $ENTITY_PATH\rt_ID_EX
+add wave -noupdate -group "Hazard Check Regs" -label "MemRead ID/EX" -radix binary $ENTITY_PATH\memread_ID_EX
+
+# ==========================================
+# 2. IF STAGE (FETCH)
+# ==========================================
+add wave -noupdate -divider "STAGE 1: FETCH"
+add wave -noupdate -group "PC Update" -label "PC Current (pc_out)" -radix hex $ENTITY_PATH\pc_out_Fetch
+add wave -noupdate -group "PC Update" -label "PC + 4 (NextIns)" -radix hex $ENTITY_PATH\NextInsAdderOut
+add wave -noupdate -group "PC Update" -label "Branch Address" -radix hex $ENTITY_PATH\BranchAdderOut
+add wave -noupdate -group "PC Update" -label "Jump Address Final" -radix hex $ENTITY_PATH\Jump_Address
+add wave -noupdate -group "PC Update" -label "Next PC Mux Out" -radix hex $ENTITY_PATH\MuxJumpOut
+
+add wave -noupdate -group "Instruction" -label "IM Output (ins_out)" -color cyan -radix hex $ENTITY_PATH\ins_MEM_out
+add wave -noupdate -group "Control Logic" -label "Jump Control" -radix binary $ENTITY_PATH\Jump
+add wave -noupdate -group "Control Logic" -label "Branch Control" -radix binary $ENTITY_PATH\Branch
+add wave -noupdate -group "Control Logic" -label "Comparator Out (Zero)" -radix binary $ENTITY_PATH\Comparator_Output
+add wave -noupdate -group "Control Logic" -label "Branch Flag" -radix binary $ENTITY_PATH\Branch_flag
+
+# >>> PIPELINE REGISTER: IF/ID <<<
+add wave -noupdate -divider "REG: IF/ID Output"
+add wave -noupdate -group "IF/ID Output" -radix hex $ENTITY_PATH\IF_ID_Output
+add wave -noupdate -group "IF/ID Input" -radix hex $ENTITY_PATH\IF_ID_input
+
+# ==========================================
+# 3. ID STAGE (DECODE)
+# ==========================================
+add wave -noupdate -divider "STAGE 2: DECODE"
+add wave -noupdate -group "Reg File Read" -label "Read Data 1" -radix hex $ENTITY_PATH\ReadData1
+add wave -noupdate -group "Reg File Read" -label "Read Data 2" -radix hex $ENTITY_PATH\ReadData2
+
+add wave -noupdate -group "Immediates" -label "Sign Extend Out" -radix hex $ENTITY_PATH\SignExtendOut
+add wave -noupdate -group "Immediates" -label "Branch Shift Out" -radix hex $ENTITY_PATH\BranchShiftOut
+add wave -noupdate -group "Immediates" -label "Jump Shift Out" -radix hex $ENTITY_PATH\JumpShiftLeftOut
+
+add wave -noupdate -group "Control Unit" -label "RegDst" -radix binary $ENTITY_PATH\Regdst
+add wave -noupdate -group "Control Unit" -label "ALU Op" -radix binary $ENTITY_PATH\Alu_op
+add wave -noupdate -group "Control Unit" -label "ALU Src" -radix binary $ENTITY_PATH\Alusrc
+add wave -noupdate -group "Control Unit" -label "Mem Read" -radix binary $ENTITY_PATH\Memread
+add wave -noupdate -group "Control Unit" -label "Mem Write" -radix binary $ENTITY_PATH\Memwrite
+add wave -noupdate -group "Control Unit" -label "Reg Write" -radix binary $ENTITY_PATH\Regwrite
+add wave -noupdate -group "Control Unit" -label "Mem to Reg" -radix binary $ENTITY_PATH\Memtoreg
+add wave -noupdate -group "Control Unit" -label "Control Input (Mux In)" -radix hex $ENTITY_PATH\Mux_Stall_Or_Continue_Input
+
+# >>> PIPELINE REGISTER: ID/EX <<<
+add wave -noupdate -divider "REG: ID/EX Output"
+add wave -noupdate -group "ID/EX Output" -radix hex $ENTITY_PATH\ID_EX_Output
+add wave -noupdate -group "ID/EX Input" -radix hex $ENTITY_PATH\ID_EX_input
+add wave -noupdate -group "ID/EX Mux Out (Stall)" -radix hex $ENTITY_PATH\id_ex_mux_output
+
+# ==========================================
+# 4. EX STAGE (EXECUTE)
+# ==========================================
+add wave -noupdate -divider "STAGE 3: EXECUTE"
+add wave -noupdate -group "Forwarding" -color magenta -label "Forward A Sel (RS)" -radix binary $ENTITY_PATH\Sel_MUX_RS
+add wave -noupdate -group "Forwarding" -color magenta -label "Forward B Sel (RT)" -radix binary $ENTITY_PATH\Sel_MUX_RT
+add wave -noupdate -group "Forwarding" -color green -label "RS Mux FWD Out" -radix hex $ENTITY_PATH\RS_Mux_FWD_out
+add wave -noupdate -group "Forwarding" -color green -label "RT Mux FWD Out" -radix hex $ENTITY_PATH\RT_Mux_FWD_out
+
+add wave -noupdate -group "ALU Inputs/Control" -label "Input B (Imm/Reg Mux)" -radix hex $ENTITY_PATH\MuxAluSrcOut
+add wave -noupdate -group "ALU Inputs/Control" -label "ALU Control" -radix hex $ENTITY_PATH\AluControlOut
+add wave -noupdate -group "ALU Outputs" -label "ALU Result" -color {DarkGreen} -radix hex $ENTITY_PATH\AluResult
+add wave -noupdate -group "ALU Outputs" -label "Write Reg Chosen (Mux)" -radix unsigned $ENTITY_PATH\Mux_Regdst_out
+
+# >>> PIPELINE REGISTER: EX/MEM <<<
+add wave -noupdate -divider "REG: EX/MEM Output"
+add wave -noupdate -group "EX/MEM Output" -radix hex $ENTITY_PATH\EX_MEM_Output
+add wave -noupdate -group "EX/MEM Input" -radix hex $ENTITY_PATH\EX_MEM_Input
+
+# ==========================================
+# 5. MEM STAGE (MEMORY)
+# ==========================================
+add wave -noupdate -divider "STAGE 4: MEMORY"
+add wave -noupdate -group "Forwarding Check" -label "WB Enable (WB_EX_MEM)" -radix binary $ENTITY_PATH\WB_EX_MEM
+add wave -noupdate -group "Forwarding Check" -label "Dest Reg (RT/RD EX_MEM)" -radix unsigned $ENTITY_PATH\RT_OR_RD_EX_MEM
+add wave -noupdate -group "Forwarding Data" -label "ALU Result (EX/MEM out)" -radix hex $ENTITY_PATH\EX_MEM_Alu_output
+
+add wave -noupdate -group "Data Memory" -label "DMem Read Data" -color {Orange} -radix hex $ENTITY_PATH\DataMemOut
+
+# >>> PIPELINE REGISTER: MEM/WB <<<
+add wave -noupdate -divider "REG: MEM/WB Output"
+add wave -noupdate -group "MEM/WB Output" -radix hex $ENTITY_PATH\MEM_WB_Output
+add wave -noupdate -group "MEM/WB Input" -radix hex $ENTITY_PATH\MEM_WB_Input
+
+# ==========================================
+# 6. WB STAGE (WRITE BACK)
+# ==========================================
+add wave -noupdate -divider "STAGE 5: WRITE BACK"
+add wave -noupdate -group "Forwarding Check" -label "WB Enable (WB_MEM_WB)" -radix binary $ENTITY_PATH\WB_MEM_WB
+add wave -noupdate -group "Forwarding Check" -label "Dest Reg (RT/RD MEM_WB)" -radix unsigned $ENTITY_PATH\RT_OR_RD_MEM_WB
+add wave -noupdate -group "Write Logic" -label "Reg Write Enable (Final)" -radix binary $ENTITY_PATH\Regwrite_Mem_WB
+
+add wave -noupdate -group "Final Data" -color blue -label "Final Write Data (Mux)" -radix hex $ENTITY_PATH\MuxMemToRegOut
+
+# ==========================================
+# 7. CONFIG & RUN
+# ==========================================
+configure wave -namecolwidth 220
+configure wave -valuecolwidth 80
+configure wave -justifyvalue left
+configure wave -signalnamewidth 1
+configure wave -snapdistance 10
+configure wave -datasetprefix 0
+configure wave -rowmargin 4
+configure wave -childrowmargin 2
