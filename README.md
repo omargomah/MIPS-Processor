@@ -1,7 +1,3 @@
-Here is the updated `README.md` file tailored specifically for your project. It incorporates the team members, the current technical status, and the academic context for your course.
-
----
-
 # MIPS 32-bit Pipelined Processor
 
 ## 📌 Project Overview
